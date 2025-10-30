@@ -1,0 +1,59 @@
+nav{
+    display: flex;
+    max-width: 1100px;
+    margin: 0 auto;
+
+}
+.suscribirse{
+    background-color: red;
+    color: white;
+    border: color red;
+}
+footer a{
+    text-decoration: none;
+    color: black;
+    text-align:start;
+}
+ul{
+    list-style: none;
+    color: black;
+}
+.suscribirse{
+    border-color: red;
+    height: 43px ;
+    width: 130px;
+    
+
+}
+section{
+    text-align: start;
+}
+form{
+display: flex;
+gap: 10px;
+align-items: flex-start;
+flex-direction: column;
+}
+button{
+    border-color: rgba(0, 0, 0, 0.219);
+    color: rgba(0, 0, 0, 0.411);
+    padding: 3px;
+    border-radius: 8px;
+}
+body{
+    text-transform: capitalize;
+    font-family: "Open Sans", sans-serif;
+    margin: 0;
+    padding: 0;
+    text-align: left;
+    
+}
+ul li{
+    line-height: 34px;
+}
+.foto{
+    justify-content: center;
+}
+.defcons{
+    color: rgba(0, 0, 0, 0.404);
+}
